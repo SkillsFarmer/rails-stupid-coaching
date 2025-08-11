@@ -13,3 +13,6 @@
  *= require_tree .
  *= require_self
  */
+ .bg {
+  background-color:rgba(242, 246, 56, 0.246);
+ }

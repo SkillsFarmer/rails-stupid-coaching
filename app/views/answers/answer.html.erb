@@ -1,0 +1,11 @@
+
+<div class="border-start border-5 px-3">
+<p><%= @question %></p>
+<p class="fst-italic">—You</p>
+</div>
+
+<div class="border-start border-5 px-3 bg">
+<p class="fw-semibold"><%= @answer %></p>
+<p class="fst-italic">—Your coach</p>
+</div>
+<%= link_to "Ask a new question", ask_path, class: "text-decoration-none"%>
